@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+*.log
+
+# Local data: phone access code, calibration recordings and logs, config backups
+calibration_sessions/
+*.bak
+.pytest_cache/
