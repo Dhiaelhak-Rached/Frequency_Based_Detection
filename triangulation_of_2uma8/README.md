@@ -8,6 +8,8 @@ options `--left-only` / `--dev-left`); only its displayed name changed to **UMA-
 
 ## How it works
 
+Step-by-step explanation of every block: [README_PROCESS.md](README_PROCESS.md).
+
 ```mermaid
 flowchart TD
     SRC["Sound source<br/>(drone, phone tone)"] --> A["UMA-8 Apex (front)<br/>7 mics"]
